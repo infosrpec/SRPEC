@@ -90,7 +90,7 @@ She was awarded with best teacher award. She has visited different countries suc
       .map((paragraph, index) => (
         <p
           key={index}
-          className="mb-3 text-[15px] leading-7 text-justify text-gray-700"
+          className="mb-2 text-[15px] leading-6 text-justify text-gray-700"
         >
           {paragraph.trim()}
         </p>
@@ -117,7 +117,7 @@ She was awarded with best teacher award. She has visited different countries suc
       {/* Content Section */}
 
       <div className="w-full py-10 px-4 md:px-8">
-  <div className="max-w-7xl mx-auto w-full">
+        <div className="max-w-7xl mx-auto w-full">
 
           {/* Left Menu */}
 
@@ -184,11 +184,11 @@ She was awarded with best teacher award. She has visited different countries suc
 
               <div className="max-w-6xl mx-auto w-full">
 
-                <h2 className="text-4xl font-bold text-center text-blue-950 mb-12">
+                <h2 className="text-4xl font-bold text-center text-blue-950 mb-8">
                   We Have A Friendly & Familiar Campus For You
                 </h2>
 
-                <div className="text-gray-700 text-justify leading-8 space-y-3">
+                <div className="text-gray-700 text-justify leading-6 space-y-2">
 
                   <p>
                     The institute Smt. S. R. Patel Engineering College was established
@@ -211,7 +211,7 @@ She was awarded with best teacher award. She has visited different countries suc
 
                 </div>
 
-                <div className="grid md:grid-cols-2 gap-6 mt-12 max-w-4xl mx-auto">
+                <div className="grid md:grid-cols-2 gap-6 mt-10 max-w-4xl mx-auto">
 
                   <div className="bg-blue-100 p-8 rounded-xl shadow hover:shadow-lg transition">
                     <h3 className="font-semibold">
@@ -276,25 +276,24 @@ She was awarded with best teacher award. She has visited different countries suc
             ) : activeTab !== "governance" ? (
 
               <>
+
                 {activeTab === "chairman" ? (
 
                   /* ================= CHAIRMAN ================= */
 
-                  <div className="max-w-6xl mx-auto w-full flex flex-col md:flex-row gap-10 items-start">
+                  <div className="max-w-6xl mx-auto w-full flex flex-col md:flex-row gap-8 items-start">
 
                     {/* LEFT - TEXT */}
 
                     <div className="w-full md:w-4/5">
 
-                      <h2 className="text-3xl font-bold text-blue-950 border-b pb-4 mb-6">
+                      <h2 className="text-3xl font-bold text-blue-950 border-b pb-3 mb-5">
                         {content[activeTab as keyof typeof content].title}
                       </h2>
 
-                      <div>
-                        {renderParagraphs(
-                          content[activeTab as keyof typeof content].text
-                        )}
-                      </div>
+                      {renderParagraphs(
+                        content[activeTab as keyof typeof content].text
+                      )}
 
                     </div>
 
@@ -322,21 +321,19 @@ She was awarded with best teacher award. She has visited different countries suc
 
                   /* ================= PRINCIPAL ================= */
 
-                  <div className="max-w-6xl mx-auto w-full flex flex-col md:flex-row gap-10 items-start">
+                  <div className="max-w-6xl mx-auto w-full flex flex-col md:flex-row gap-8 items-start">
 
                     {/* LEFT - TEXT */}
 
                     <div className="w-full md:w-4/5">
 
-                      <h2 className="text-3xl font-bold text-blue-950 border-b pb-4 mb-6">
+                      <h2 className="text-3xl font-bold text-blue-950 border-b pb-3 mb-5">
                         {content[activeTab as keyof typeof content].title}
                       </h2>
 
-                      <div>
-                        {renderParagraphs(
-                          content[activeTab as keyof typeof content].text
-                        )}
-                      </div>
+                      {renderParagraphs(
+                        content[activeTab as keyof typeof content].text
+                      )}
 
                     </div>
 
@@ -362,22 +359,21 @@ She was awarded with best teacher award. She has visited different countries suc
 
                 ) : (
 
-                 
                   /* ================= OTHER TABS ================= */
 
-<div className="w-full max-w-5xl mx-auto px-4 md:px-8">
+                  <div className="w-full max-w-5xl mx-auto px-4 md:px-8">
 
-  <h2 className="text-3xl font-bold text-blue-950 border-b pb-3 mb-5 text-center">
-    {content[activeTab as keyof typeof content].title}
-  </h2>
+                    <h2 className="text-3xl font-bold text-blue-950 border-b pb-3 mb-5 text-center">
+                      {content[activeTab as keyof typeof content].title}
+                    </h2>
 
-  <div className="max-w-5xl mx-auto">
-    {renderParagraphs(
-      content[activeTab as keyof typeof content].text
-    )}
-  </div>
+                    <div className="max-w-5xl mx-auto">
+                      {renderParagraphs(
+                        content[activeTab as keyof typeof content].text
+                      )}
+                    </div>
 
-</div>
+                  </div>
 
                 )}
 
