@@ -116,8 +116,8 @@ She was awarded with best teacher award. She has visited different countries suc
 
       {/* Content Section */}
 
-      <div className="w-full py-12 px-0">
-        <div className="w-full">
+      <div className="w-full py-10 px-4 md:px-8">
+  <div className="max-w-7xl mx-auto w-full">
 
           {/* Left Menu */}
 
@@ -178,7 +178,7 @@ She was awarded with best teacher award. She has visited different countries suc
 
           </div> */}
 
-          <div className="bg-white rounded-xl shadow-lg p-8">
+          <div className="bg-white rounded-xl shadow-lg px-5 py-6 md:px-10 md:py-8 w-full">
 
             {activeTab === "college" ? (
 
@@ -362,21 +362,22 @@ She was awarded with best teacher award. She has visited different countries suc
 
                 ) : (
 
+                 
                   /* ================= OTHER TABS ================= */
 
-                  <div className="max-w-6xl mx-auto w-full">
+<div className="w-full max-w-5xl mx-auto px-4 md:px-8">
 
-                    <h2 className="text-3xl font-bold text-blue-950 border-b pb-4 mb-6">
-                      {content[activeTab as keyof typeof content].title}
-                    </h2>
+  <h2 className="text-3xl font-bold text-blue-950 border-b pb-3 mb-5 text-center">
+    {content[activeTab as keyof typeof content].title}
+  </h2>
 
-                    <div>
-                      {renderParagraphs(
-                        content[activeTab as keyof typeof content].text
-                      )}
-                    </div>
+  <div className="max-w-5xl mx-auto">
+    {renderParagraphs(
+      content[activeTab as keyof typeof content].text
+    )}
+  </div>
 
-                  </div>
+</div>
 
                 )}
 
